@@ -1,6 +1,6 @@
 # AURX AccountExport v1.00 - read-only, no trading
 [INFO]
-gmt_time,2026.12.09 21:57:05
+gmt_time,2026.12.09 22:02:03
 currency,USD
 balance,49877.73
 equity,49877.73
@@ -12,7 +12,7 @@ day_start_balance,50271.90
 today_closed_pl,-394.17
 open_positions,0
 trade_allowed,1
-connected,1
+connected,0
 [POSITIONS]
 position_id,open_time_utc,symbol,type,lots,entry,sl,tp,price_now,profit,swap,magic
 [DEALS] last 7 days, oldest_first
