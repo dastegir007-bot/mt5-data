@@ -1,22 +1,20 @@
 # AURX AccountExport v1.00 - read-only, no trading
 [INFO]
-gmt_time,2026.12.17 09:25:03
+gmt_time,2026.12.17 09:30:03
 currency,USD
-balance,50341.55
-equity,50091.35
-floating_pl,-250.20
-margin,7351.86
-free_margin,42989.69
+balance,50041.67
+equity,50041.67
+floating_pl,0.00
+margin,0.00
+free_margin,50041.67
 prague_day_start_utc,2026.12.16 23:00:00
 day_start_balance,50009.90
-today_closed_pl,331.65
-open_positions,2
+today_closed_pl,31.77
+open_positions,0
 trade_allowed,1
 connected,1
 [POSITIONS]
 position_id,open_time_utc,symbol,type,lots,entry,sl,tp,price_now,profit,swap,magic
-317318122,2026.12.17 08:35:05,XAUUSD,sell,0.15,3671.930,3701.930,0.000,3684.270,-185.10,0.00,260416
-317322459,2026.12.17 08:47:13,XAUUSD,sell,0.15,3679.930,3709.930,0.000,3684.270,-65.10,0.00,260416
 [DEALS] last 7 days, oldest_first
 time_utc,position_id,symbol,type,entry,lots,price,profit,commission,swap,magic
 2026.12.11 07:10:06,315329380,XAUUSD,buy,out,0.03,3670.710,277.92,-0.08,-0.81,26102001
@@ -38,3 +36,5 @@ time_utc,position_id,symbol,type,entry,lots,price,profit,commission,swap,magic
 2026.12.17 08:05:05,317281053,XAUUSD,buy,out,0.15,3672.380,97.95,-0.39,0.00,260416
 2026.12.17 08:35:05,317318122,XAUUSD,sell,in,0.15,3671.930,0.00,-0.39,0.00,260416
 2026.12.17 08:47:13,317322459,XAUUSD,sell,in,0.15,3679.930,0.00,-0.39,0.00,260416
+2026.12.17 09:28:07,317322459,XAUUSD,buy,out,0.15,3685.920,-89.85,-0.39,0.00,260416
+2026.12.17 09:28:07,317318122,XAUUSD,buy,out,0.15,3685.880,-209.25,-0.39,0.00,260416
