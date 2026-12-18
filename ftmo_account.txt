@@ -1,6 +1,6 @@
 # AURX AccountExport v1.00 - read-only, no trading
 [INFO]
-gmt_time,2026.12.18 16:35:02
+gmt_time,2026.12.18 16:40:02
 currency,USD
 balance,50087.93
 equity,50087.93
