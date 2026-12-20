@@ -2,9 +2,9 @@
 # server time = broker time; PKT = server + 5h (Exness server is UTC)
 [INFO]
 symbol,XAUUSDm
-server_time,2026.12.20 03:45:10
-gmt_time,2026.12.20 03:45:10
-vps_local_time,2026.12.19 19:45:10
+server_time,2026.12.20 04:00:10
+gmt_time,2026.12.20 04:00:10
+vps_local_time,2026.12.19 20:00:10
 last_tick_time,2026.12.18 21:57:55
 bid,3656.967
 ask,3657.167
