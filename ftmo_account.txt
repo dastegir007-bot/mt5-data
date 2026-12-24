@@ -1,6 +1,6 @@
 # AURX AccountExport v1.00 - read-only, no trading
 [INFO]
-gmt_time,2026.12.24 07:20:00
+gmt_time,2026.12.24 07:25:00
 currency,USD
 balance,49952.23
 equity,49952.23
@@ -11,7 +11,7 @@ prague_day_start_utc,2026.12.23 23:00:00
 day_start_balance,50190.76
 today_closed_pl,-238.53
 open_positions,0
-trade_allowed,1
+trade_allowed,0
 connected,1
 [POSITIONS]
 position_id,open_time_utc,symbol,type,lots,entry,sl,tp,price_now,profit,swap,magic
