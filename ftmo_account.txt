@@ -1,6 +1,6 @@
 # AURX AccountExport v1.00 - read-only, no trading
 [INFO]
-gmt_time,2026.12.30 05:34:37
+gmt_time,2026.12.30 05:39:37
 currency,USD
 balance,49952.23
 equity,49952.23
@@ -17,7 +17,6 @@ connected,1
 position_id,open_time_utc,symbol,type,lots,entry,sl,tp,price_now,profit,swap,magic
 [DEALS] last 7 days, oldest_first
 time_utc,position_id,symbol,type,entry,lots,price,profit,commission,swap,magic
-2026.12.23 05:38:11,318602315,XAUUSD,sell,in,0.15,3593.380,0.00,-0.38,0.00,260416
 2026.12.23 05:56:33,318602315,XAUUSD,buy,out,0.15,3598.810,-81.45,-0.38,0.00,260416
 2026.12.23 05:56:33,318596198,XAUUSD,buy,out,0.15,3598.860,-221.40,-0.38,0.00,260416
 2026.12.23 15:56:34,318767021,XAUUSD,sell,in,0.15,3580.610,0.00,-0.38,0.00,260416
